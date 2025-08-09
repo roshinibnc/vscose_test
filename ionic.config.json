@@ -1,0 +1,7 @@
+{
+  "name": "wave-integration",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
